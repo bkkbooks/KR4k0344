@@ -1,0 +1,34 @@
+canonical_identifier: bkk:krp/KR4k0344/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR4k0344/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 蕭子顯晉史草一卷
+  identifiers:
+    krp: KR4k0344
+  tags:
+    kr-categories: KR4k
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0344.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR4k0344_001-CHANT.yaml, hash: 'sha256:b18c4869a175a1779dd25f181bc4a0cb0ba4bd58fb691f7addad40a6c96aa515'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4k0344_001-CHANT.markers.yaml, hash: 'sha256:2b6b8ae408a3c6a080ad435b61cf8d2dfe73e4ae7b347f770a5a63465ef3b1e8'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4k0344_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 249
+  label: 蕭子顯晉史草
+  type: section
+  level: 1
+hash: sha256:f11dabfe70d3ad0cbf4f700de457b9df01df0c7a60b9cdd206604427b19da719

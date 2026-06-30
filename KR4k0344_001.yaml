@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4k0344/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 蕭子顯晉史草明帝大寧三年十二月夜有赤氣如牙旗長短四面西南最多案天文占此為濛星一曰刀星亂之象大興末及此再見王敦蘇峻之禍其應切矣開元占經八十六王導妻妒導有衆妾在別館妻知之持食刀將往公遽命駕患牛遲手捉麈尾以柄助打牛蔡謨聞之後詣王謂曰朝廷欲加公九錫王自敘謙志蔡曰不聞餘物唯聞短轅犢車長柄麈尾導大慚太平廣記二百四十六引晉史孝武太元十年謝安于步邱築埭後人為之召伯埭御覽二十八引晉史北狄各以部落為類其人居塞內者有屠各萎莎羌渠賀賴等種通鑑注晉紀三引晉史通典一百九十五鮮卑被髮左衽故呼為索頭通鑑注晉紀二十四引蕭子顯曰
+  hash: sha256:038893cb3d36010778bb5b4dbd164ba84e54c2c36f8044284bfa259a4839c965
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4k0344_CHANT_001-1a.1-h}
+metadata:
+  title: 蕭子顯晉史草一卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0344.xml
+hash: sha256:c6003119b8820cfedf34fa446bc768d409f301d3386fe0e1a4be653410edd78d
