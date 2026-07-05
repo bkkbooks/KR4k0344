@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR4k0344_001.yaml, hash: 'sha256:c6003119b8820cfedf34fa446bc768d409f301d3386fe0e1a4be653410edd78d'}
+  - {seq: 1, filename: KR4k0344_001.yaml, hash: 'sha256:b18c4869a175a1779dd25f181bc4a0cb0ba4bd58fb691f7addad40a6c96aa515'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR4k0344_001.markers.yaml, hash: 'sha256:f228dd9d1da43bcc44c3e7b0a5ca6493f565152be73197984ce1d1ce21b31325'}
+  - {seq: 1, role: markers, filename: assets/KR4k0344_001.markers.yaml, hash: 'sha256:f270f4291cbab00f880a50d5fda4a84afa16e6f7ea09da6f31525a68d15813a6'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 蕭子顯晉史草
   type: section
   level: 1
-hash: sha256:fdbe09bf48923e1d7c68a038b3655bae010aeb7685163daf8074f9e19c1ff597
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:559acf240eb516368761fda1a1cba9fed842c70143487dc080d582fa9c30a24e
