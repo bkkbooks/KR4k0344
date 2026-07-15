@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR4k0344/v1
 canonical_location: https://kanripo.org/bkk/KR4k0344/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 蕭子顯晉史草一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR4k0344_001.yaml, hash: 'sha256:b18c4869a175a1779dd25f181bc4a0cb0ba4bd58fb691f7addad40a6c96aa515'}
+  - {seq: 1, filename: KR4k0344_001.yaml, hash: 'sha256:c6003119b8820cfedf34fa446bc768d409f301d3386fe0e1a4be653410edd78d'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR4k0344_001.markers.yaml, hash: 'sha256:f270f4291cbab00f880a50d5fda4a84afa16e6f7ea09da6f31525a68d15813a6'}
+  - {seq: 1, role: markers, filename: assets/KR4k0344_001.markers.yaml, hash: 'sha256:8dd77be9e7b9117e6abcda1e4aa9e3fb2a3aa1f6bd61d6d1dfa26db087451a71'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 蕭子顯晉史草
   type: section
   level: 1
-hash: sha256:559acf240eb516368761fda1a1cba9fed842c70143487dc080d582fa9c30a24e
+hash: sha256:cc4b57d428b5cbe692afa8c03fe93936c99fb18f4e9574f2c78a567a8bbbf07a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
